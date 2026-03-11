@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">RandomQuoteApp</string>
+    <string name="this_app_generates_motivational_quotes_using_the_zenquotes_api">This app generates motivational quotes using the ZenQuotes API.</string>
+    <string name="new_quote">Get New Quote</string>
+    <string name="info">Info</string>
+</resources>
